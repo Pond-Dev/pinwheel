@@ -20,7 +20,14 @@ Press **Esc** any time to stop.
 
 ## Your helper
 
-A small helper plays along and nudges your mouse toward the target. It goes with your hand instead of fighting it. Let go of the mouse and it keeps playing for you.
+A small helper plays along and nudges your mouse toward the target. It goes with your hand instead of fighting it. Take your hand off the mouse and it keeps playing for you.
+
+Pick when it helps:
+
+| Setting | What it does |
+|---|---|
+| **always on** | Helps you the whole round. |
+| **hold to lock** | Waits until you hold the **left mouse button**, then locks on. Let go of the button and the mouse is all yours again. |
 
 Pick how much help you want:
 
